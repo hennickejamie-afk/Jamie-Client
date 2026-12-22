@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "jamieclient",
+  "version": "1.0.0",
+  "name": "Jamie Client",
+  "description": "Deutscher HUD-, Bau- und Trainings-Client. Keine Cheats.",
+  "authors": ["Jamie"],
+  "license": "MIT",
+  "icon": "assets/jamieclient/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["de.jamie.client.JamieClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
